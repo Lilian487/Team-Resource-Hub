@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Resource Hub</title>
+  <style>
+    :root { --bg: #ffffff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --accent: #0969da; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); }
+    header { padding: 24px 20px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    .muted { color: var(--muted); font-size: 13px; }
+    main { padding: 20px; max-width: 900px; margin: 0 auto; }
+    .search { display: flex; gap: 8px; margin-bottom: 24px; }
+    .search input { flex: 1; padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; }
+    .search button { padding: 10px 16px; border: 1px solid var(--line); border-radius: 6px; background: #f6f8fa; cursor: pointer; }
+    section.category { margin-bottom: 28px; }
+    section.category h2 { font-size: 16px; border-left: 3px solid var(--accent); padding-left: 8px; }
+    ul.resources { list-style: none; padding: 0; margin: 10px 0 0; }
+    ul.resources li { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; margin-bottom: 8px; }
+    ul.resources a { color: var(--accent); text-decoration: none; font-size: 14px; }
+    ul.resources a:hover { text-decoration: underline; }
+    .tag { display: inline-block; font-size: 12px; color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding: 16px 20px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Team Resource Hub</h1>
+    <p class="muted">Browse active resources by category — MCSP1433 group project skeleton</p>
+  </header>
+
+  <main>
+    <form class="search" onsubmit="return false;">
+      <input type="search" id="keyword" placeholder="Search resources by keyword (TRH-7)" aria-label="Search resources">
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- TRH-6: categories are rendered in the order configured by the administrator -->
+    <section class="category" data-category="study">
+      <h2>Study Resources</h2>
+      <ul class="resources">
+        <li><a href="#" data-resource="sample-1">Sample resource one</a> <span class="tag">study · active</span></li>
+        <li><a href="#" data-resource="sample-2">Sample resource two</a> <span class="tag">study · active</span></li>
+      </ul>
+    </section>
+
+    <section class="category" data-category="tools">
+      <h2>Tools</h2>
+      <ul class="resources">
+        <li><a href="#" data-resource="sample-3">Sample resource three</a> <span class="tag">tools · active</span></li>
+      </ul>
+    </section>
+
+    <section class="category" data-category="community">
+      <h2>Community</h2>
+      <ul class="resources">
+        <li><a href="#" data-resource="sample-4">Sample resource four</a> <span class="tag">community · active</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Static skeleton for TRH-6 (browse by category) and TRH-7 (keyword filter). No backend yet.</p>
+  </footer>
+</body>
+</html>
