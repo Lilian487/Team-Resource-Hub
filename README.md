@@ -1,6 +1,6 @@
 # Team Resource Hub
 
-Course project for **MCSP1433 Software Project Management & Configuration — Project 01 (SPMP)**.
+Course project for **MCSP1433 Software Project Management & Configuration — Project 01 (SPMP)**, group **Apex**.
 
 Team Resource Hub is a small web catalogue where students browse, search and manage curated
 learning-resource links by category. The backlog, sprints and acceptance criteria live in Jira;
@@ -10,19 +10,19 @@ this repository holds the source code and the configuration-management assets.
 | --- | --- |
 | Jira board | https://smartcampus360g3.atlassian.net/jira/software/projects/TRH/boards/2 |
 | Jira backlog | https://smartcampus360g3.atlassian.net/jira/software/projects/TRH/boards/2/backlog |
-| SPMP document | submitted separately with the Project 01 deliverables |
+| SPMP document | [SPMP.md](SPMP.md) in this repository |
 
 ## Team
 
-| Member | Student ID | GitHub handle |
-| --- | --- | --- |
-| LI XINXIAN | MCS261037 | @Lilian487 |
-| ZHOU SHUN | MCS261052 | @zhoushun-mcs261052 |
-| CHEN CANHUI | MCS261024 | pending confirmation |
-| LIU WEIXIN | pending confirmation | pending confirmation |
-| YUANHAO LI | pending confirmation | pending confirmation |
+| Member | Student ID | GitHub handle | Scrum role |
+| --- | --- | --- | --- |
+| LIU WEIXIN | MCS261040 | @Baobaoshiniba | Product Owner |
+| LI XINXIAN | MCS261037 | @Lilian487 | Scrum Master |
+| ZHOU SHUN | MCS261052 | @zhoushun-mcs261052 | Developer |
+| CHEN CANHUI | MCS261024 | @kotoumi86 | Developer |
+| LI YUANHAO | MCS251082 | @golden114514 | Developer |
 
-Scrum roles are recorded in the SPMP (section 1.2).
+Module ownership (M1–M5) and the Scrum roles are recorded in [SPMP.md](SPMP.md), section 1.
 
 ## Branch model
 
@@ -76,6 +76,7 @@ Then open a pull request into `develop` and request a review from a teammate.
 ```
 .
 ├── README.md                      # this file
+├── SPMP.md                        # software project management plan
 ├── .gitignore
 ├── .github/pull_request_template.md
 └── src/index.html                 # static skeleton of the resource catalogue (TRH-6)
@@ -88,4 +89,4 @@ TRH-6 and TRH-7 will turn into working features.
 
 A story is done when: the code is peer-reviewed and merged into `develop` via pull request, tests
 pass, no critical or high defects remain, documentation is updated, and the Product Owner has
-checked the acceptance criteria. The full DoD and the risk matrix are in the SPMP.
+checked the acceptance criteria. The full DoD and the risk matrix are in [SPMP.md](SPMP.md).
