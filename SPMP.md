@@ -1,8 +1,8 @@
 # Software Project Management Plan — Team Resource Hub
 
-**Course:** MCSP1433 Software Project Management & Configuration
-**Project code:** Project 01 (SPMP)
-**Date:** 3 December 2026
+- **Course:** MCSP1433 Software Project Management & Configuration
+- **Project code:** Project 01 (SPMP)
+- **Date:** 3 December 2026
 
 ## Project Identification & Tool Links
 
